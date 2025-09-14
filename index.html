@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Namakkal Meat Shop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background: #b22222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    nav {
+      background: #8b0000;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: url("https://images.unsplash.com/photo-1604909053060-36df0fba9b56") no-repeat center center/cover;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+      padding: 30px 0;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #b22222;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #8b0000;
+    }
+
+    footer {
+      background: #b22222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Namakkal Meat Shop</h1>
+    <p>Fresh & Quality Meat Everyday</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Fresh Chicken, Mutton & Fish Delivered Daily</h2>
+  </section>
+
+  <div class="container" id="products">
+    <h2 style="text-align:center; margin-bottom:20px;">Our Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1603048297172-c3f8e85f1a7d" alt="Chicken">
+        <h3>Fresh Chicken</h3>
+        <p>₹220 / kg</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908177328-3f94a515a6e0" alt="Mutton">
+        <h3>Fresh Mutton</h3>
+        <p>₹700 / kg</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1562158074-159a0c178c91" alt="Fish">
+        <h3>Fresh Fish</h3>
+        <p>₹350 / kg</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="about">
+    <h2 style="text-align:center;">About Us</h2>
+    <p style="text-align:center; max-width:600px; margin:auto;">
+      Welcome to Namakkal Meat Shop. We provide fresh and hygienic meat products sourced directly 
+      from trusted farmers and suppliers. Quality and customer satisfaction are our top priorities.
+    </p>
+  </div>
+
+  <div class="container" id="contact">
+    <h2 style="text-align:center;">Contact Us</h2>
+    <p style="text-align:center;">📍 Namakkal, Tamil Nadu</p>
+    <p style="text-align:center;">📞 +91 98765 43210</p>
+    <p style="text-align:center;">✉ contact@namakkalmeatshop.com</p>
+  </div>
+
+  <footer>
+    <p>© 2025 Namakkal Meat Shop | Designed with ❤</p>
+  </footer>
+
+  <script>
+    // Simple popup when clicking order button
+    const buttons = document.querySelectorAll(".btn");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        alert("Thank you for ordering from Namakkal Meat Shop!");
+      });
+    });
+  </script>
+</body>
+</html>
